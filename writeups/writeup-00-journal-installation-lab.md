@@ -81,13 +81,13 @@ La documentation de Wazuh recommande **4 vCPU, 8 Go de RAM et 120 Go de disque**
 *Les deux machines virtuelles du lab.*
 
 ![Les snapshots de sauvegarde](../captures/virtualbox-instantanes.png)
-*Les snapshots pris avant les grandes étapes.*
+*Les snapshots pris.*
 
 ![Tableau de bord Wazuh avec l'agent actif](../captures/wazuh-agent-actif.png)
 *Le tableau de bord Wazuh avec 1 agent actif sur 1.*
 
 
-(Floute tout mot de passe visible, notamment celui de l'administrateur Wazuh.)
+
 
 ## 9. Prochaines étapes
 

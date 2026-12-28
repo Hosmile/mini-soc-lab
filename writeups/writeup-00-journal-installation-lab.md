@@ -75,7 +75,7 @@ La documentation de Wazuh recommande **4 vCPU, 8 Go de RAM et 120 Go de disque**
 - Les snapshots avant chaque grande étape permettent de revenir en arrière en quelques minutes.
 - Un lab sur une seule machine impose des arbitrages de ressources : il faut planifier quelles VMs tournent ensemble.
 
-## 8. Captures suggérées
+## 8. Captures 
 
 - `captures/virtualbox-liste-vms.png` : les deux VMs dans VirtualBox
 - `captures/virtualbox-instantanes.png` : les snapshots

@@ -77,10 +77,10 @@ La documentation de Wazuh recommande **4 vCPU, 8 Go de RAM et 120 Go de disque**
 
 ## 8. Captures 
 
-- `captures/virtualbox-liste-vms.png` : les deux VMs dans VirtualBox
-- `captures/virtualbox-instantanes.png` : les snapshots
-- `captures/wazuh-agent-actif.png` : le tableau de bord avec l'agent actif
-- `captures/wazuh-install-warning.png` : l'avertissement sur la configuration matérielle
+- `../captures/virtualbox-liste-vms.png` : les deux VMs dans VirtualBox
+- `../captures/virtualbox-instantanes.png` : les snapshots
+- `../captures/wazuh-agent-actif.png` : le tableau de bord avec l'agent actif
+
 
 (Floute tout mot de passe visible, notamment celui de l'administrateur Wazuh.)
 

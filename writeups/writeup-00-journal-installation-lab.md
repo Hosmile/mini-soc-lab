@@ -75,11 +75,16 @@ La documentation de Wazuh recommande **4 vCPU, 8 Go de RAM et 120 Go de disque**
 - Les snapshots avant chaque grande étape permettent de revenir en arrière en quelques minutes.
 - Un lab sur une seule machine impose des arbitrages de ressources : il faut planifier quelles VMs tournent ensemble.
 
-## 8. Captures 
+## 8. Captures
 
-- `../captures/virtualbox-liste-vms.png` : les deux VMs dans VirtualBox
-- `../captures/virtualbox-instantanes.png` : les snapshots
-- `../captures/wazuh-agent-actif.png` : le tableau de bord avec l'agent actif
+![Les deux VMs dans VirtualBox](../captures/virtualbox-liste-vms.png)
+*Les deux machines virtuelles du lab.*
+
+![Les snapshots de sauvegarde](../captures/virtualbox-instantanes.png)
+*Les snapshots pris avant les grandes étapes.*
+
+![Tableau de bord Wazuh avec l'agent actif](../captures/wazuh-agent-actif.png)
+*Le tableau de bord Wazuh avec 1 agent actif sur 1.*
 
 
 (Floute tout mot de passe visible, notamment celui de l'administrateur Wazuh.)
